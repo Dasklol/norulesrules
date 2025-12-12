@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOOD NORULES | ПРАВИЛА ПРОТИВ ЧИТЕРСТВА</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #8b0000, #000);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 5px solid #ff0000;
+        }
+
+        .title {
+            font-size: 3em;
+            color: #fff;
+            text-shadow: 0 0 10px #ff0000;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #ccc;
+            font-size: 1.2em;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .rules-section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid #ff0000;
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.1);
+        }
+
+        .section-title {
+            color: #ff4444;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::before {
+            content: "⚠️";
+            margin-right: 10px;
+            font-size: 1.5em;
+        }
+
+        .rule-list {
+            list-style: none;
+        }
+
+        .rule-item {
+            background: rgba(255, 0, 0, 0.1);
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+        }
+
+        .rule-item::before {
+            content: "❌";
+            font-size: 1.5em;
+            margin-right: 15px;
+            color: #ff4444;
+        }
+
+        .rule-text {
+            flex: 1;
+            font-size: 1.1em;
+        }
+
+        .allowed-section {
+            background: rgba(0, 255, 0, 0.05);
+            border-left: 5px solid #00aa00;
+            margin-top: 50px;
+        }
+
+        .allowed-section .section-title {
+            color: #00aa00;
+        }
+
+        .allowed-section .section-title::before {
+            content: "✅";
+        }
+
+        .allowed-item {
+            background: rgba(0, 255, 0, 0.1);
+            border: 1px solid rgba(0, 255, 0, 0.3);
+        }
+
+        .allowed-item::before {
+            content: "✅";
+            color: #00aa00;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            border-top: 1px solid #333;
+            margin-top: 50px;
+        }
+
+        .server-info {
+            background: rgba(255, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+            font-size: 1.1em;
+        }
+
+        .highlight {
+            color: #ff4444;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2em;
+            }
+            
+            .container {
+                padding: 0 10px;
+            }
+            
+            .rules-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="title">BLOOD NORULES</div>
+        <div class="subtitle">SCP: Secret Laboratory Server</div>
+    </div>
+
+    <div class="container">
+        <div class="server-info">
+            <span class="highlight">«No Rules» означает свободу игры, но не свободу читерства.</span><br>
+            Все остальные игровые действия разрешены!
+        </div>
+
+        <div class="rules-section">
+            <div class="section-title">ЗАПРЕЩЕНО:</div>
+            <ul class="rule-list">
+                <li class="rule-item">
+                    <div class="rule-text">
+                        <strong>Читы и читерское ПО</strong><br>
+                        Любые программы для автоматического наведения, видимости сквозь стены, изменения игровых файлов
+                    </div>
+                </li>
+                <li class="rule-item">
+                    <div class="rule-text">
+                        <strong>Использование багов в своих целях</strong><br>
+                        Намеренное использование ошибок игры для получения преимущества
+                    </div>
+                </li>
+                <li class="rule-item">
+                    <div class="rule-text">
+                        <strong>Атаки на сервер</strong><br>
+                        Любые попытки вызвать лаги, фризы или падение сервера, ддос атаки
+                    </div>
+                </li>
+                <li class="rule-item">
+                    <div class="rule-text">
+                        <strong>Обход бана</strong><br>
+                        Использование VPN, новых аккаунтов или других способов обойти блокировку
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="rules-section allowed-section">
+            <div class="section-title">РАЗРЕШЕНО (это NoRules!):</div>
+            <ul class="rule-list">
+                <li class="rule-item allowed-item">
+                    <div class="rule-text">
+                        <strong>Любая игровая тактика</strong><br>
+                        Предательство, обман, командные убийства, тимерство.
+                    </div>
+                </li>
+                <li class="rule-item allowed-item">
+                    <div class="rule-text">
+                        <strong>Любое оружие и предметы</strong><br>
+                        Используйте всё, что есть в игре, без ограничений
+                    </div>
+                </li>
+                <li class="rule-item allowed-item">
+                    <div class="rule-text">
+                        <strong>Свобода действий</strong><br>
+                        Играйте как хотите, если не нарушаете правила выше
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        SCP:SL Blood NoRules Server<br>
+    </div>
+</body>
+</html>
